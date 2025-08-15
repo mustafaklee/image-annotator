@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\musta\\OneDrive\\Masa\u00FCst\u00FC\\ImageAnnotator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1BF45016-918A-4A5F-837E-1DE9AB1DB727}|Repositories\\App.Repositories.csproj|c:\\users\\musta\\onedrive\\masa\u00FCst\u00FC\\imageannotator\\repositories\\extensions\\repositoryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1BF45016-918A-4A5F-837E-1DE9AB1DB727}|Repositories\\App.Repositories.csproj|solutionrelative:repositories\\extensions\\repositoryextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{775A0432-66AC-4182-BE58-3DB4577CB0D3}|Services\\App.Services.csproj|c:\\users\\musta\\onedrive\\masa\u00FCst\u00FC\\imageannotator\\services\\statsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{775A0432-66AC-4182-BE58-3DB4577CB0D3}|Services\\App.Services.csproj|solutionrelative:services\\statsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{775A0432-66AC-4182-BE58-3DB4577CB0D3}|Services\\App.Services.csproj|c:\\users\\musta\\onedrive\\masa\u00FCst\u00FC\\imageannotator\\services\\istatsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{775A0432-66AC-4182-BE58-3DB4577CB0D3}|Services\\App.Services.csproj|solutionrelative:services\\istatsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B68F33-D46D-49D2-A195-4E3DB20375A4}|App.Api\\App.Api.csproj|c:\\users\\musta\\onedrive\\masa\u00FCst\u00FC\\imageannotator\\app.api\\controllers\\statscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B68F33-D46D-49D2-A195-4E3DB20375A4}|App.Api\\App.Api.csproj|solutionrelative:app.api\\controllers\\statscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15B68F33-D46D-49D2-A195-4E3DB20375A4}|App.Api\\App.Api.csproj|c:\\users\\musta\\onedrive\\masa\u00FCst\u00FC\\imageannotator\\app.api\\controllers\\imageannotationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15B68F33-D46D-49D2-A195-4E3DB20375A4}|App.Api\\App.Api.csproj|solutionrelative:app.api\\controllers\\imageannotationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 346,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 365,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RepositoryExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Masa\u00FCst\u00FC\\ImageAnnotator\\Repositories\\Extensions\\RepositoryExtensions.cs",
+              "RelativeDocumentMoniker": "Repositories\\Extensions\\RepositoryExtensions.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Masa\u00FCst\u00FC\\ImageAnnotator\\Repositories\\Extensions\\RepositoryExtensions.cs",
+              "RelativeToolTip": "Repositories\\Extensions\\RepositoryExtensions.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwCMAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:09:59.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StatsService.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Masa\u00FCst\u00FC\\ImageAnnotator\\Services\\StatsService.cs",
+              "RelativeDocumentMoniker": "Services\\StatsService.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Masa\u00FCst\u00FC\\ImageAnnotator\\Services\\StatsService.cs",
+              "RelativeToolTip": "Services\\StatsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:08:37.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IStatsService.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Masa\u00FCst\u00FC\\ImageAnnotator\\Services\\IStatsService.cs",
+              "RelativeDocumentMoniker": "Services\\IStatsService.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Masa\u00FCst\u00FC\\ImageAnnotator\\Services\\IStatsService.cs",
+              "RelativeToolTip": "Services\\IStatsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:08:33.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ImageAnnotationController.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Masa\u00FCst\u00FC\\ImageAnnotator\\App.Api\\Controllers\\ImageAnnotationController.cs",
+              "RelativeDocumentMoniker": "App.Api\\Controllers\\ImageAnnotationController.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Masa\u00FCst\u00FC\\ImageAnnotator\\App.Api\\Controllers\\ImageAnnotationController.cs",
+              "RelativeToolTip": "App.Api\\Controllers\\ImageAnnotationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:06:49.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StatsController.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Masa\u00FCst\u00FC\\ImageAnnotator\\App.Api\\Controllers\\StatsController.cs",
+              "RelativeDocumentMoniker": "App.Api\\Controllers\\StatsController.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Masa\u00FCst\u00FC\\ImageAnnotator\\App.Api\\Controllers\\StatsController.cs",
+              "RelativeToolTip": "App.Api\\Controllers\\StatsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:03:56.792Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

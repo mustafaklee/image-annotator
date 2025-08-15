@@ -1,10 +1,6 @@
-﻿using Microsoft.Extensions.Configuration;
+﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
-using Microsoft.EntityFrameworkCore;
-using App.Repositories.Products;
-using App.Repositories.Entities;
-using Microsoft.AspNetCore.Identity;
-using App.Repositories.Jwt;
 namespace App.Repositories.Extensions
 {
     //	  <FrameworkReference Include="Microsoft.AspNetCore.App" />
@@ -37,6 +33,7 @@ namespace App.Repositories.Extensions
             //services.AddScoped<ITokenRepository, TokenRepository>();
             services.AddScoped<IImageRepository, ImageRepository>();
 
+            services.AddScoped<IStatsRepository, StatsRepository>();
             services.AddScoped<IUnitOfWork, UnitOfWork>();
             //services.AddScoped<IProductRepository, ProductRepository>();
             ////generic oldugu icin typeof ifadesi kullanıldı.

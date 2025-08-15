@@ -1,4 +1,4 @@
-﻿using App.Repositories.Dtos;
+﻿using App.Repositories.Dtos.Images;
 using App.Services.Products;
 using Microsoft.AspNetCore.Mvc;
 
@@ -20,10 +20,10 @@ namespace App.Api.Controllers
             return CreateActionResult(await ımageService.Images(page, pageSize));
         }
 
-        [HttpGet]
-        public async Task<IActionResult> LabeledFolders()
+        [HttpGet("{page:int}/{pageSize:int}")]
+        public async Task<IActionResult> LabeledFolders(int page = 1, int pageSize = 40)
         {
-            return CreateActionResult(await ımageService.LabeledFolders());
+            return CreateActionResult(await ımageService.LabeledFolders(page,pageSize));
         }
         [HttpGet("{folderId:int}")]
         public async Task<IActionResult> LabeledImages(int folderId)
@@ -35,6 +35,18 @@ namespace App.Api.Controllers
         public async Task<IActionResult> MissingFolder(int folderId, string folderPath)
         {
             return CreateActionResult(await ımageService.MissingFolder(folderId, folderPath));
+        }
+
+        [HttpGet("{page:int}/{pageSize:int}")]
+        public async Task<IActionResult> FailFolders(int page = 1, int pageSize = 40)
+        {
+            return CreateActionResult(await ımageService.FailFolders(page, pageSize));
+        }
+
+        [HttpGet]
+        public async Task<IActionResult> Tags()
+        {
+            return CreateActionResult(await ımageService.Tags());
         }
     }
 }

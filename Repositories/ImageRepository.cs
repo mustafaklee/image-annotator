@@ -1,5 +1,6 @@
 ﻿using App.Repositories.Associations;
 using App.Repositories.Dtos;
+using App.Repositories.Dtos.Images;
 using Microsoft.EntityFrameworkCore;
 
 namespace App.Repositories
@@ -155,8 +156,9 @@ namespace App.Repositories
             return result;
         }
 
-        public async ValueTask<object> LabeledFolders(int doctorId)
+        public async ValueTask<object> LabeledFolders(int doctorId,int page,int pageSize)
         {
+            int skip = (page - 1) * pageSize;
             var labeledFolderInfos = await appDbContext.Image
             .Where(img => (img.BiradsDensities.Any(fd => fd.DoctorId == doctorId) ||
             img.ImageFindings.Any(fd => fd.DoctorId == doctorId)) && 
@@ -169,6 +171,8 @@ namespace App.Repositories
             })
             .Distinct()
             .AsNoTracking()
+            .Skip(skip)
+            .Take(pageSize)
             .ToListAsync();
 
             var result = labeledFolderInfos
@@ -242,6 +246,36 @@ namespace App.Repositories
                     }
                 }).ToList()
             };
+            return result;
+        }
+
+        public async ValueTask<object> FailFolders(int page, int pageSize)
+        {
+            int skip = (page - 1) * pageSize;
+            var labeledFolderInfos = await appDbContext.Image
+            .Where(img => img.Folder.isFail == 1)
+            .Select(img => new
+            {
+                img.FolderId,
+                img.Folder.FolderPath,
+                img.Folder.isFail
+            })
+            .Distinct()
+            .AsNoTracking()
+            .Skip(skip)
+            .Take(pageSize)
+            .ToListAsync();
+
+            var result = labeledFolderInfos
+                .GroupBy(x => new { x.FolderId, x.FolderPath, x.isFail })
+                .Select(g => new FolderFotoDto
+                {
+                    FolderId = g.Key.FolderId,
+                    FolderPath = g.Key.FolderPath,
+                    isFail = g.Key.isFail
+
+                })
+                .ToList();
             return result;
         }
     }

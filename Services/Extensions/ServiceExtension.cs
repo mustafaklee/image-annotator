@@ -1,6 +1,5 @@
 ﻿using App.Services.ExceptionHandler;
 using App.Services.Products;
-using App.Services.Products.Mapping;
 using FluentValidation;
 using FluentValidation.AspNetCore;
 using Microsoft.Extensions.Configuration;
@@ -28,7 +27,7 @@ namespace App.Services.Extensions
             //burda ise hatayı işleme evresine denk geliyoruz.bu bölüm true döndüğü için exception başka bir yere takılmaz.
             services.AddExceptionHandler<GlobalExceptionHandler>();
             services.AddScoped<IImageService,ImageService>();
-
+            services.AddScoped<IStatsService, StatsService>();
             return services;
         }
     }
